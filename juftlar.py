@@ -1,4 +1,4 @@
-n = int(input("Nechta son kiritasiz: "))
+n = int(input("Nechta son kiritasiz? "))
 juftlar = []
 
 for i in range(n):
@@ -6,10 +6,11 @@ for i in range(n):
     if son % 2 == 0:
         juftlar.append(son)
 
-print("Juft sonlar royxati:", juftlar)
+print("Juft sonlar ro'yxati:", juftlar)
 print("Juft sonlar soni:", len(juftlar))
 
-if juftlar:
-    print("Ortacha qiymati:", sum(juftlar) / len(juftlar))
+if len(juftlar) > 0:
+    ortacha = sum(juftlar) / len(juftlar)
+    print("O'rtacha qiymat:", ortacha)
 else:
-    print("Juft son kiritilmadi.")
+    print("Juft sonlar kiritilmadi.")

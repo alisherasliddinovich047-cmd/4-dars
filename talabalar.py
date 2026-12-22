@@ -5,7 +5,7 @@ eng_yuqori_ism = ""
 eng_yuqori_ball = -1
 
 for ism, ball in talabalar:
-    print(f"Talaba: {ism}, Ball: {ball}")
+    print(f"{ism}: {ball}")
     jami_ball += ball
     if ball > eng_yuqori_ball:
         eng_yuqori_ball = ball
@@ -13,5 +13,5 @@ for ism, ball in talabalar:
 
 ortacha_ball = jami_ball / len(talabalar)
 
-print(f"\nEng yuqori ball egasi: {eng_yuqori_ism} ({eng_yuqori_ball})")
-print(f"Ortacha ball: {ortacha_ball:.2f}")
+print(f"Eng yuqori ball egasi: {eng_yuqori_ism} ({eng_yuqori_ball})")
+print(f"O'rtacha ball: {ortacha_ball:.2f}")

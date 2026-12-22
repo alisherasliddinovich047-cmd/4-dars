@@ -1,4 +1,4 @@
-n = int(input("Nechta son kiritasiz: "))
+n = int(input("Nechta son kiritasiz? "))
 sonlar = []
 
 for i in range(n):
@@ -6,5 +6,5 @@ for i in range(n):
     sonlar.append(son)
 
 print("Teskari tartibda:", sonlar[::-1])
-print("Osishtartibida:", sorted(sonlar))
+print("O'sish tartibida:", sorted(sonlar))
 print("Kamayish tartibida:", sorted(sonlar, reverse=True))
